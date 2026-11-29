@@ -1,17 +1,17 @@
 {
  "erklaerung": "Feed-Rotation (7 Tage): 0=#1+#2 günstigster Hin/Rück, 1=#3 Preisstürze (ohne → Schritt 2), 2=#4+#5 Top 5 Hin/Rück, 3=#6+#7+#8 Familie, 4=#9 Top 5 Kombinationen, 5=#10 nach Dauer, 6=#11 Bestpreise pro Monat",
- "naechster_schritt": 6,
+ "naechster_schritt": 0,
  "heute": {
-  "tag": "2026-11-28",
-  "schritt": 5,
+  "tag": "2026-11-29",
+  "schritt": 6,
   "erledigt": [
-   "nach_dauer/facebook",
-   "nach_dauer/instagram"
+   "bestpreise_pro_monat/facebook",
+   "bestpreise_pro_monat/instagram"
   ],
   "fertig": true,
   "ids": {
-   "nach_dauer/facebook": "1397445043459853_122115123969545110",
-   "nach_dauer/instagram": "18164669878441811"
+   "bestpreise_pro_monat/facebook": "1397445043459853_122115589785545110",
+   "bestpreise_pro_monat/instagram": "18122873476964931"
   }
  }
 }
