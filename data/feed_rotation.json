@@ -1,21 +1,17 @@
 {
  "erklaerung": "Feed-Rotation (7 Tage): 0=#1+#2 günstigster Hin/Rück, 1=#3 Preisstürze (ohne → Schritt 2), 2=#4+#5 Top 5 Hin/Rück, 3=#6+#7+#8 Familie, 4=#9 Top 5 Kombinationen, 5=#10 nach Dauer, 6=#11 Bestpreise pro Monat",
- "naechster_schritt": 1,
+ "naechster_schritt": 2,
  "heute": {
-  "tag": "2026-11-30",
-  "schritt": 0,
+  "tag": "2026-12-01",
+  "schritt": 1,
   "erledigt": [
-   "guenstigster_hinflug/facebook",
-   "guenstigster_hinflug/instagram",
-   "guenstigster_rueckflug/facebook",
-   "guenstigster_rueckflug/instagram"
+   "preisstuerze/facebook",
+   "preisstuerze/instagram"
   ],
   "fertig": true,
   "ids": {
-   "guenstigster_hinflug/facebook": "1397445043459853_122116029123545110",
-   "guenstigster_hinflug/instagram": "18105136262432510",
-   "guenstigster_rueckflug/facebook": "1397445043459853_122116029759545110",
-   "guenstigster_rueckflug/instagram": "18060427799600075"
+   "preisstuerze/facebook": "1397445043459853_122116463151545110",
+   "preisstuerze/instagram": "18120528449103248"
   }
  }
 }
