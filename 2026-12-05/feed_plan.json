@@ -1,0 +1,12 @@
+{
+ "datum": "2026-12-05",
+ "schritt": 4,
+ "tag_im_kreis": 5,
+ "hinweis": "",
+ "beitraege": [
+  {
+   "name": "top5_kombinationen",
+   "datei": "feed_r_top5_kombinationen"
+  }
+ ]
+}
