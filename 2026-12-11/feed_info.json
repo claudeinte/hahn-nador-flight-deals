@@ -1,0 +1,14 @@
+{
+ "hinflug": {
+  "tag": "2027-01-20",
+  "preis": 16.99,
+  "abflug": "08:00",
+  "datei": "feed_1_hinflug"
+ },
+ "rueckflug": {
+  "tag": "2027-01-26",
+  "preis": 20.99,
+  "abflug": "10:30",
+  "datei": "feed_2_rueckflug"
+ }
+}
