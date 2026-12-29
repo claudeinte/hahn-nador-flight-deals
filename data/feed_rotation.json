@@ -1,25 +1,17 @@
 {
  "erklaerung": "Feed-Rotation (7 Tage): 0=#1+#2 günstigster Hin/Rück, 1=#3 Preisstürze (ohne → Schritt 2), 2=#4+#5 Top 5 Hin/Rück, 3=#6+#7+#8 Familie, 4=#9 Top 5 Kombinationen, 5=#10 nach Dauer, 6=#11 Bestpreise pro Monat",
- "naechster_schritt": 4,
+ "naechster_schritt": 5,
  "heute": {
-  "tag": "2026-12-28",
-  "schritt": 3,
+  "tag": "2026-12-29",
+  "schritt": 4,
   "erledigt": [
-   "familie_hinflug/facebook",
-   "familie_hinflug/instagram",
-   "familie_rueckflug/facebook",
-   "familie_rueckflug/instagram",
-   "familie_hin_und_zurueck/facebook",
-   "familie_hin_und_zurueck/instagram"
+   "top5_kombinationen/facebook",
+   "top5_kombinationen/instagram"
   ],
   "fertig": true,
   "ids": {
-   "familie_hinflug/facebook": "1397445043459853_122125780707545110",
-   "familie_hinflug/instagram": "18201039670394940",
-   "familie_rueckflug/facebook": "1397445043459853_122125781169545110",
-   "familie_rueckflug/instagram": "18509839693111617",
-   "familie_hin_und_zurueck/facebook": "1397445043459853_122125781547545110",
-   "familie_hin_und_zurueck/instagram": "18363412657269359"
+   "top5_kombinationen/facebook": "1397445043459853_122126055003545110",
+   "top5_kombinationen/instagram": "18112612022022633"
   }
  }
 }
