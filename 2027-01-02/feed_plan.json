@@ -1,0 +1,12 @@
+{
+ "datum": "2027-01-02",
+ "schritt": 1,
+ "tag_im_kreis": 2,
+ "hinweis": "",
+ "beitraege": [
+  {
+   "name": "preisstuerze",
+   "datei": "feed_r_preisstuerze"
+  }
+ ]
+}
